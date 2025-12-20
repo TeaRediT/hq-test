@@ -2,127 +2,197 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vanilla-app-template/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/hq-test/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vanilla App Template</title>
-    <script type="module" crossorigin src="/vanilla-app-template/index.js"></script>
-    <link rel="stylesheet" crossorigin href="/vanilla-app-template/assets/styles-DvPDDfy5.css">
+    <title>hq test</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script type="module" crossorigin src="/hq-test/index.js"></script>
+    <link rel="modulepreload" crossorigin href="/hq-test/assets/vendor-Cb7VvBBu.js">
+    <link rel="stylesheet" crossorigin href="/hq-test/assets/vendor-BfPs2Zf6.css">
+    <link rel="stylesheet" crossorigin href="/hq-test/assets/index-DVVABFaT.css">
   </head>
   <body>
-    <header class="header">
-  <div class="container">
-    <nav class="nav">
-      <a class="nav-logo" href="./index.html" aria-label="Site logo">
-        <svg class="nav-logo-icon" width="100" height="30">
-          <use href="/vanilla-app-template/assets/sprite-E8vg0sBb.svg#logo"></use>
-        </svg>
-      </a>
-      <ul class="nav-list">
-        <li class="nav-item">
-          <a class="nav-link {=$highlight-act}" href="./page-2.html">Page 2</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link {=$highlight-curr}" href="./page-3.html">Page 3</a>
-        </li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-
-    <main>
-      <!-- Loads the specified .html file -->
-      <section class="vite-promo">
-  <div class="container">
-    <div class="vite-promo-thumb">
-      <a
-        class="vite-promo-link"
-        href="https://vitejs.dev/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Link to Vite official website"
-        title="Vite.js  build tool"
-      >
-        <!-- Path to images as from index.html file -->
-        <img
-          class="pic"
-          src="/vanilla-app-template/assets/vite-logo-9o_aqrTe.png"
-          alt="Vite logo"
-          width="640"
-          height="640"
-        />
-      </a>
+    <div class="topbar">
+      <div>
+        <ul class="nav">
+          <li>Home</li>
+          <li>Client Area</li>
+          <li>My Notes</li>
+          <li>My Account</li>
+          <li>Logout</li>
+        </ul>
+      </div>
+      <p>Friday, 19 December 2025, 12:28</p>
     </div>
-    <h1 class="main-title">
-      <span class="main-title-gradient">Vite</span>
-      Template by
-      <a
-        class="main-title-link"
-        href="https://github.com/goitacademy/vanilla-app-template"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        GoIT
-      </a>
-    </h1>
-  </div>
-</section>
-
-      <article class="badges">
-  <div class="container">
-    <ul class="badges-list">
-      <li class="badges-item">
-        <a
-          class="badges-link"
-          href="https://www.npmjs.com/package/vite-plugin-html-inject"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          HTML Inject
-        </a>
-      </li>
-      <li class="badges-item">
-        <a
-          class="badges-link"
-          href="https://www.npmjs.com/package/vite-plugin-full-reload"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Full Reload
-        </a>
-      </li>
-      <li class="badges-item">
-        <a
-          class="badges-link"
-          href="https://www.npmjs.com/package/postcss-sort-media-queries"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Sort Media Queries
-        </a>
-      </li>
-    </ul>
-  </div>
-</article>
-
+    <header class="header">
+      <a class="logo" href="#"><img class="logo" src="/hq-test/assets/logo-DNdgWBED.gif" alt="" /></a>
+      <ul class="header-nav">
+        <li><p>clients</p></li>
+        <li><p>Orders</p></li>
+        <li><p>Billing</p></li>
+        <li><p>Support</p></li>
+        <li><p>Reports</p></li>
+        <li><p>Utilities</p></li>
+        <li><p>Addons</p></li>
+        <li><p>Setup</p></li>
+        <li><p>Help</p></li>
+      </ul>
+      <input class="header-input" type="text" />
+    </header>
+    <div class="thumb"></div>
+    <main>
+      <div class="main-content">
+        <div class="sidebar"></div>
+        <div class="content">
+          <h1>Client Profile</h1>
+          <div class="btns">
+            <button>ClientName - #id</button>
+            <button class="hide-btn"><span>Hide</span> notes</button>
+          </div>
+          <div class="acccc">
+            <div class="notes-thumb ac">
+              <div class="ac-header">
+                <button class="ac-trigger"></button>
+              </div>
+              <ul class="notes ac-panel">
+                <li>
+                  <div class="notes-header">
+                    <p>Lorem, ipsum.</p>
+                    <p>06/09/2025 19:18</p>
+                  </div>
+                  <div class="notes-content">
+                    <p>
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Nesciunt, provident!
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <div class="notes-header">
+                    <p>Lorem, ipsum.</p>
+                    <p>06/09/2025 19:18</p>
+                  </div>
+                  <div class="notes-content">
+                    <p>Lorem ipsum dolor sit amet.</p>
+                  </div>
+                </li>
+                <li>
+                  <div class="notes-header">
+                    <p>Lorem, ipsum.</p>
+                    <p>06/09/2025 19:18</p>
+                  </div>
+                  <div class="notes-content">
+                    <p>Lorem ipsum dolor sit amet consectetur.</p>
+                  </div>
+                </li>
+                <li>
+                  <div class="notes-header">
+                    <p>Lorem, ipsum.</p>
+                    <p>06/09/2025 19:18</p>
+                  </div>
+                  <div class="notes-content"><p>Lorem, ipsum dolor.</p></div>
+                </li>
+                <li>
+                  <div class="notes-header">
+                    <p>Lorem, ipsum.</p>
+                    <p>06/09/2025 19:18</p>
+                  </div>
+                  <div class="notes-content">
+                    <p>Lorem ipsum dolor sit amet.</p>
+                  </div>
+                </li>
+                <li>
+                  <div class="notes-header">
+                    <p>Lorem, ipsum.</p>
+                    <p>06/09/2025 19:18</p>
+                  </div>
+                  <div class="notes-content">
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing.</p>
+                  </div>
+                </li>
+                <li>
+                  <div class="notes-header">
+                    <p>Lorem, ipsum.</p>
+                    <p>06/09/2025 19:18</p>
+                  </div>
+                  <div class="notes-content">
+                    <p>
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <div class="notes-header">
+                    <p>Lorem, ipsum.</p>
+                    <p>06/09/2025 19:18</p>
+                  </div>
+                  <div class="notes-content">
+                    <p>Lorem ipsum dolor sit amet.</p>
+                  </div>
+                </li>
+                <li>
+                  <div class="notes-header">
+                    <p>Lorem, ipsum.</p>
+                    <p>06/09/2025 19:18</p>
+                  </div>
+                  <div class="notes-content"><p>Lorem, ipsum dolor.</p></div>
+                </li>
+                <li>
+                  <div class="notes-header">
+                    <p>Lorem, ipsum.</p>
+                    <p>06/09/2025 19:18</p>
+                  </div>
+                  <div class="notes-content">
+                    <p>Lorem ipsum dolor sit amet consectetur.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <ul class="user-nav-list">
+            <li class="user-nav-item">Summary</li>
+            <li class="user-nav-item">Profile</li>
+            <li class="user-nav-item">Contacts</li>
+            <li class="user-nav-item">Products/Services</li>
+            <li class="user-nav-item">Domains</li>
+            <li class="user-nav-item">Billable Items</li>
+            <li class="user-nav-item">Invoices</li>
+            <li class="user-nav-item">Transactions</li>
+            <li class="user-nav-item">Emails</li>
+            <li class="user-nav-item">Notes (10)</li>
+            <li class="user-nav-item">Ext. Logs</li>
+          </ul>
+          <div class="user-content">
+            <h2 class="client-name">#id - ClientName</h2>
+            <div class="client-summary">
+              <ul class="summary-list">
+                <li class="summary-item"></li>
+                <li class="summary-item"></li>
+                <li class="summary-item"></li>
+                <li class="summary-item"></li>
+              </ul>
+              <div class="user-items">
+                <div class="user-hosting">
+                  <p>Products/Services</p>
+                </div>
+                <div class="user-addons">
+                  <p>Addons</p>
+                </div>
+                <div class="user-domains">
+                  <p>Domains</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </main>
-
-    <footer class="footer">
-  <div class="container">
-    <p class="footer-desc">
-      Made with ✨ by
-      <a
-        class="footer-link"
-        href="https://goit.global/ua/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        GoIT team
-      </a>
-    </p>
-  </div>
-</footer>
-
 
   </body>
 </html>
